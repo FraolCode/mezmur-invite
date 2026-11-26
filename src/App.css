@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold: #FACC15;
+  --color-deep-blue: #0B1B3D;
+  --font-ethiopic: "Noto Serif Ethiopic", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+body {
+  background-color: #0B1B3D;
+  color: white;
+  overflow-x: hidden;
+  font-family: "Inter", sans-serif;
+}
+
+/* Custom Scrollbar for a premium feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0B1B3D;
+}
+::-webkit-scrollbar-thumb {
+  background: #FACC15;
+  border-radius: 4px;
+}
